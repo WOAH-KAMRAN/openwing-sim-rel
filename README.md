@@ -1,6 +1,6 @@
 # OpenWing Flight Simulator
 
-**Play: https://woah-kamran.github.io/openwing-sim-rel/**
+**This has moved. Play: https://openwingsim.github.io**
 
 Fly a model aircraft in your browser with the real [OpenWing](https://github.com/WOAH-KAMRAN/OPEN_WING) firmware, running in
 software (SITL). Use a USB transmitter or the keyboard; see [README.txt](README.txt) for the controls. A desktop browser with a
